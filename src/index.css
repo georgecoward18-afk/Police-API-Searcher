@@ -1,0 +1,80 @@
+body {background-color:aquamarine;
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+h1, h4{text-align: center;}
+
+.center{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.method{
+  display: inline-block;
+  width: 47vw;
+  padding: 5px;
+  margin: 5px;
+  height: auto;
+}
+
+.force-method{
+  display: inline-block;
+  width: 31vw;
+  padding: 5px;
+  margin: 5px;
+}
+
+.neighbour {
+  display: inline-block;
+  height: auto;
+}
+
+.neighbour-method, .crime-method {
+  padding: 5px;
+  margin: 5px;
+  height: 100%;
+  width: 23vw;
+}
+
+.method:active, .neighbour-method:active {
+background: #aa0c0c;
+  -webkit-box-shadow: inset 0px 0px 5px #c1c1c1;
+     -moz-box-shadow: inset 0px 0px 5px #c1c1c1;
+          box-shadow: inset 0px 0px 5px #c1c1c1;
+   outline: none;  
+}
+
+.divide{
+  height: 2px;
+  background-color: black;
+  width: 100%;
+  margin: 7px;
+}
+
+.forceBlock, .displayBlock{
+  background: white;
+  padding: 15px;
+  margin: 10px;
+  border-radius: 15px;
+  border: black solid 2px;
+}
+
+.indent{
+  background: white;
+  padding: 3px;
+  margin-left: 20px;
+}
+
+p{margin-top: 0;
+margin-bottom: 0;}
